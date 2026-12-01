@@ -53,6 +53,13 @@ com `ibpt code 'X' was not found`. O 11.05 agora é gerado pelo NBS para todos o
 arquivos de GO dos códigos 99.xx foram versionados. Os de RJ existem só no bucket e ficam protegidos,
 porque o `publish-r2.js` nunca apaga códigos manuais (`nbs: null` no mapa).
 
+Em 01/12/2026 o 99.01 ("Serviços sem a incidência de ISSQN e ICMS", item 99 da lista nacional de
+serviços) passou a ter arquivo manual nas 27 UFs, com os valores do arquivo de GO: 13,45% federal,
+15,45% federal importado, 0% estadual e 0% municipal (versão 21.1.F). Antes disso, a NFS-e de
+prefeitura municipal com esse código falhava com `ibpt code '99.01' was not found` em todo estado
+sem o arquivo. O arquivo de RJ, que só existia no bucket, passou a ser versionado. O 99.99 continua
+só em GO e RJ.
+
 Em 29/09/2026 as tabelas `lc116` e `nbs` foram regeneradas com a **26.2.B**
 (vigência 20/09/2026 a 31/10/2026), com `--clean`. Foram removidos 2.808 arquivos NBS de códigos que
 não existem mais no IBPT (versões 15.1.B, 15.1.C e 17.1.A). Nenhum arquivo LC116 foi removido.
