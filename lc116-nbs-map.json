@@ -6,6 +6,6 @@
   "1602": { "nbs": "104019000", "description": "Outros serviços de transporte de natureza municipal" },
   "1725": { "nbs": "114063300", "description": "Inserção de textos, desenhos e outros materiais de propaganda e publicidade, em qualquer meio" },
   "2505": { "nbs": "126030000", "description": "Cessão de uso de espaços em cemitérios para sepultamento" },
-  "9901": { "nbs": null, "description": "Código genérico (não é item da LC 116), criado à mão para algumas UFs" },
+  "9901": { "nbs": null, "description": "Serviços sem a incidência de ISSQN e ICMS (item 99 da lista nacional, não é item da LC 116); manual nas 27 UFs" },
   "9999": { "nbs": null, "description": "Código genérico (não é item da LC 116), criado à mão para algumas UFs" }
 }
