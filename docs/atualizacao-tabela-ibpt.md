@@ -60,6 +60,11 @@ prefeitura municipal com esse código falhava com `ibpt code '99.01' was not fou
 sem o arquivo. O arquivo de RJ, que só existia no bucket, passou a ser versionado. O 99.99 continua
 só em GO e RJ.
 
+Em 11/12/2026 o 99.03 (locação, cessão de uso e arrendamento de imóveis, item 99 da lista nacional,
+fato gerador só de IBS/CBS) passou a ter arquivo manual nas 27 UFs, com os mesmos valores do 99.01:
+13,45% federal, 15,45% federal importado, 0% estadual e 0% municipal (versão 21.1.F). Antes disso, o
+cadastro de código de serviço 990301 com código federal 99.03 falhava, porque nenhuma UF tinha o arquivo.
+
 Em 29/09/2026 as tabelas `lc116` e `nbs` foram regeneradas com a **26.2.B**
 (vigência 20/09/2026 a 31/10/2026), com `--clean`. Foram removidos 2.808 arquivos NBS de códigos que
 não existem mais no IBPT (versões 15.1.B, 15.1.C e 17.1.A). Nenhum arquivo LC116 foi removido.
